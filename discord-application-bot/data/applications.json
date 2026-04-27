@@ -1,0 +1,68 @@
+{
+  "applications": {
+    "app_1777324852_751806885258199121": {
+      "id": "app_1777324852_751806885258199121",
+      "user_id": 751806885258199121,
+      "username": "eskalane (?<)",
+      "category": "main",
+      "created_at": "2026-04-27T21:20:52.238503+00:00",
+      "status": "rejected",
+      "channel_id": 1498433777574350900,
+      "log_message_id": 1498433780623343626,
+      "fields": {
+        "game_nick": "ттт",
+        "static": "ттт",
+        "age": "ттт",
+        "recoil": "ттт",
+        "families": "тттт"
+      },
+      "moderator_id": 751806885258199121,
+      "rejection_reason": "ьтт т"
+    },
+    "app_1777324953_751806885258199121": {
+      "id": "app_1777324953_751806885258199121",
+      "user_id": 751806885258199121,
+      "username": "eskalane (?<)",
+      "category": "main",
+      "created_at": "2026-04-27T21:22:33.417469+00:00",
+      "status": "pending",
+      "channel_id": 1498434202138574971,
+      "log_message_id": 1498434205225582743,
+      "fields": {
+        "game_nick": "тоот",
+        "static": "т иррт",
+        "age": "ошо",
+        "recoil": "иорро",
+        "families": "оттио"
+      },
+      "moderator_id": null,
+      "rejection_reason": null
+    },
+    "app_1777325526_751806885258199121": {
+      "id": "app_1777325526_751806885258199121",
+      "user_id": 751806885258199121,
+      "username": "eskalane (?<)",
+      "category": "main",
+      "created_at": "2026-04-27T21:32:06.655833+00:00",
+      "status": "pending",
+      "channel_id": 1498436605671899268,
+      "log_message_id": 1498436609291587646,
+      "fields": {
+        "game_nick": "смс",
+        "static": "вмв",
+        "age": "смс",
+        "recoil": "вмв",
+        "families": "мвм"
+      },
+      "moderator_id": null,
+      "rejection_reason": null
+    }
+  },
+  "user_applications": {
+    "751806885258199121": [
+      "app_1777324852_751806885258199121",
+      "app_1777324953_751806885258199121",
+      "app_1777325526_751806885258199121"
+    ]
+  }
+}

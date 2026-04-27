@@ -1,0 +1,23 @@
+{
+  "token": "MTQ5NjE5NTM3NDcyODIxNjczNg.GAUxBM.kFfIweda55ONkXTQx0X8LyV-6m9zPz-IrPDnbI", 
+  "guild_id": 1266976440985976924,   
+  "application_channel_id": 1484295378047209663,
+  "log_channel_id": 1484295355553288313,
+  "application_category_id": 1484295326633427137,
+  "moderator_role_ids": [
+    1484295302738350090,
+    1484295303598444687,
+    1484295305175371933,
+    1484295304357613718,
+    1484295319222227005
+  ],
+  "voice_channel_ids": [
+    1484295372242161766,
+    1484295417276399759,
+    1484295445047017674
+  ],
+  "glory_logo_url": "glory.png",
+  "categories": [
+    {"label": "za9vk1 - Основная заявка", "value": "main"}
+  ]
+}
